@@ -108,10 +108,40 @@
 </div>
         </form>
         <div id="resultado" class="resultado"></div>
+               <section id="buscar-empleo" class="buscar-empleo">
+            <style>
+                .buscar-empleo{margin-top:30px;padding:24px;border-radius:12px;background:#f0f7ff;border:1px solid #cfe3ff}
+                .buscar-empleo h2{margin:0 0 6px;color:#003366}
+                .buscar-empleo p{margin:0 0 14px;color:#444}
+                .empleo-botones{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+                .empleo-botones a{flex:1 1 140px;text-align:center;padding:14px 10px;border-radius:10px;color:#fff;font-weight:bold;text-decoration:none}
+                .empleo-botones a[aria-disabled="true"]{opacity:.45}
+                #btn-infojobs{background:#167db7}#btn-linkedin{background:#0a66c2}#btn-indeed{background:#2557a7}
+                #empleo-aviso{font-size:14px;color:#b45309;margin-top:10px}
+                .empleo-nota{font-size:13px !important;color:#666 !important;margin-top:14px !important}
+            </style>
+            <h2>🔎 Busca ofertas de empleo reales</h2>
+            <p>Escribe el trabajo que buscas y tu ciudad. Te llevamos a las ofertas publicadas ahora mismo en los principales portales de empleo.</p>
+            <div class="form-group">
+                <label for="empleo-puesto">¿Qué trabajo buscas?</label>
+                <input type="text" id="empleo-puesto" placeholder="Ej.: camarero, dependienta, administrativo" />
+            </div>
+            <div class="form-group">
+                <label for="empleo-ciudad">¿Dónde?</label>
+                <input type="text" id="empleo-ciudad" placeholder="Ej.: Madrid" />
+            </div>
+            <div class="empleo-botones">
+                <a id="btn-infojobs" href="#buscar-empleo" target="_blank" rel="noopener">Ver en InfoJobs</a>
+                <a id="btn-linkedin" href="#buscar-empleo" target="_blank" rel="noopener">Ver en LinkedIn</a>
+                <a id="btn-indeed" href="#buscar-empleo" target="_blank" rel="noopener">Ver en Indeed</a>
+            </div>
+            <p id="empleo-aviso">Escribe primero el trabajo que buscas.</p>
+            <p class="empleo-nota">Las ofertas se abren en cada portal, donde podrás inscribirte. MiCVGratis no está relacionado con InfoJobs, LinkedIn ni Indeed.</p>
+        </section> 
     </div>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="script.js"></script>
-
+    <script src="empleo.js"></script>
     <footer>
         <p>&copy; 2026 MiCVGratis</p>
         <div class="footer-links">
